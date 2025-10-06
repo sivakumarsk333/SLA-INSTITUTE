@@ -1,0 +1,56 @@
+.invoice-box
+{
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    border: 1px solid white;
+    box-shadow: 0 0 red green blue alpha;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: cadetblue;
+    line-height: 1.5;
+   
+}
+ .invoice-box table{
+    width: 100%;
+    text-align: left;
+    border-collapse: collapse;
+ }
+ .invoice-box table td{
+    padding: 45px;
+    vertical-align: top;
+ }
+   .titlt-box table.title
+   {
+    font-size: 45px;
+    line-height: 45px;
+    color: blueviolet;
+   }
+   .titlt-box table.heading td {
+    background-color: antiquewhite;
+    border-bottom: 1px solid white;
+    font-size: bold;
+   }
+   .titlt-box table.item td{
+    border-bottom: 1px solid white;
+   }
+   .titlt-box table.item .last td{
+    border-bottom: 1px solid white;
+   }
+   .titlt-box table.item td{
+    border-bottom: 1px solid white;
+   }
+.titlt-box table.total td :nth-child(2){
+    
+    border-top: 2px solid white;
+    font-size: bold;
+   }
+   @media only screen and(max-width:400px)
+{
+ .invoice-box table tr.top table td,
+ .invoice-box table tr.information table td
+ {
+   width:50%;
+   display:block;
+   text-align:center
+ }   
+}

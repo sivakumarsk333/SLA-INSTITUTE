@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        const people=[
+            {name:"siva",age:25},
+            {name:"sk",age:18},
+            {name:"er",age:21}
+        ]
+         const num=people.filter(people=>people.age>=18)
+ 
+    // document.write("<p>"+num+"</p>")
+    document.getElementById("demo").innerHTML=num
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: aliceblue;
+}
+.grid-container
+{
+    /* container into css grid layout */
+    display: grid;
+    /* create 3 equals width column - ( repeat :(3,1fr)) */
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
+.grid-item
+{
+    background-color: rgb(40, 75, 5);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: medium;
+    border-radius: 5px;
+}

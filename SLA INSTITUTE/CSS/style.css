@@ -1,0 +1,43 @@
+body{
+    font-family: sans-serif;
+    margin:0;
+    padding: 40px;
+    background-color: aliceblue;
+}
+.grid-container
+{
+  
+    /* container into css grid layout */
+    display: grid;
+    /* create 3 equals width column - ( repeat :(3,1fr)) */
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:4px;
+    padding: 10px;
+    background-color: #fff;
+   
+   
+}
+.grid-item-1
+{
+     padding: 20px;
+    background-color: skyblue;
+    color: white;
+   text-align: center;
+    font-size: medium;
+   
+}
+.grid-item-2{
+    background-color: orangered;
+    text-align: center;
+    padding: 20px;
+    color: aliceblue;
+     font-size: medium;
+}
+.grid-item-3{
+    background-color: rgb(0, 85, 255);
+    text-align: center;
+    padding: 20px;
+    color: aliceblue;
+     font-size: medium;
+}
+

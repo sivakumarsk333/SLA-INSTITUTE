@@ -1,0 +1,30 @@
+*{
+    max-width: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    overflow: hidden;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+.navbar
+{
+    background: #333;
+    padding: 10px 0;
+}
+.nav-links{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+.nav-links li+li{
+    margin-left: 20px;
+}
+.nav-links
+ a{
+    color: azure;
+ }

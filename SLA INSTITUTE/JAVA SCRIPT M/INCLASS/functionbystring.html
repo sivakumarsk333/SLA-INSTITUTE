@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>string methods</h1>
+    <button onclick="stringToUppercase()">touppercase</button>
+    <button onclick="stringTolowercase()">tolowercase</button>
+    <button onclick="stringsubstring()">tosubstring</button>
+    <button onclick="stringreplace()">toreplace</button>
+    <button onclick="stringsplit()">tosplit</button>
+    <div id="output">output will be appear here</div>
+    <script>
+        let fruits=['app','orrane','banana'];
+        let sentence="hai welcome sk";
+        function stringToUppercase(){
+            document.getElementById("output").innerHTML="ToUppercase "+""+sentence.toUpperCase();
+        }
+        function stringTolowercase(){
+            document.getElementById("output").innerHTML="Tolowercase "+""+sentence.toLowerCase();
+        }
+         function  stringsubstring(){
+            document.getElementById("output").innerHTML="substring "+ ""+sentence.replace(6,11);
+        }
+         function stringreplace(){
+            document.getElementById("output").innerHTML="replace "+ ""+sentence.replace("welcome","onboard");
+        }
+        function stringsplit(){
+            document.getElementById("output").innerHTML="split "+ ""+sentence.split(" ");
+        }
+        
+    </script>
+</body>                                                                                                                        
+</html>

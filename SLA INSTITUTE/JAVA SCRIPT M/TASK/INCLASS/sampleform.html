@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<label for="">1st Number :</label>
+<input type="text" placeholder="enter 1ST number" id="input"><br><br>
+2nd:number
+<input type="text" placeholder="enter 2nT number" id="input2"><br><br>
+
+<button onclick="input()">Multiplay</button>
+<button onclick="input1()">divide</button>
+
+<div id="new">
+
+</div>
+
+                                                                 
+
+    <script>
+
+        function input(){
+
+            let num1 = Number (document.getElementById("input").value)
+            let num2 = Number (document.getElementById("input2").value)
+            let num3=num1*num2;
+            let result=document.getElementById("new")
+            result.innerHTML=num3;  
+            
+        }
+        function input1(){
+
+            let num1 = Number (document.getElementById("input").value)
+            let num2 = Number (document.getElementById("input2").value)
+            let num3=num1/num2;
+            let result=document.getElementById("new")
+            result.innerHTML=num3;  
+            
+        }
+       
+
+    </script>
+</body>
+</html>

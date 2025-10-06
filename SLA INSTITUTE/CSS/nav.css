@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: arial;
+
+}
+.navbar{
+    background-color: rgb(15, 3, 27);
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    display: grid;
+    border: 2px solid ;
+}
+.nav-links 1{
+    margin: 0 15px;
+}
+.nav-links a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: aliceblue;
+    transition: background 0.3s;
+}
+.nav-links a:hover{
+    background-color: chocolate;
+}

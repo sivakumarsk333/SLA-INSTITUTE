@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background-color: aquamarine;
+            padding: 40px;
+        }
+        input,button{
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        #result{
+            margin-top: 20px;
+            font-weight: bold;
+            color: azure;
+        }
+    </style>
+</head>
+<body>
+    <h2>Remove script if it starts at index 4</h2>
+    <input type="text" id="inputString" placeholder="enter your string">
+    <button onclick="checkandremovescript()">checkstrimg</button>
+    <div id="result"></div>
+</body>
+<script>
+ function checkandremovescript(){
+const input=document.getElementById("inputString").value;
+const target="Script"
+const index=4;
+let result;
+if(input.substring(index,index+target.length)===target)
+{
+    result=input.slice(0,index)+input.slice(index+target.length);
+}
+else
+{
+    result=input;
+}
+document.getElementById("result").textContent="result"+result;
+
+ }
+
+</script>
+
+
+</html>

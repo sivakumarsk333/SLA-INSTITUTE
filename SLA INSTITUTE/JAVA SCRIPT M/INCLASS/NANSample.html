@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>NAN(mot a Number)</h2>
+    <input type="text" id="input" placeholder="enter a valye">
+    <button onclick="scan()">submit</button>
+    <p id="output1"></p>
+
+    <script>
+
+        function scan(){
+             let num = document.getElementById("input").value;
+             let output = parseFloat(num)
+             if(isNaN(output))
+             {
+                document.getElementById("output1").textContent=`${output} its not anumber`
+             }
+             else{
+                 document.getElementById("output1").textContent=`${output} its a anumber`
+             }
+        }
+    </script>
+</body>
+</html>

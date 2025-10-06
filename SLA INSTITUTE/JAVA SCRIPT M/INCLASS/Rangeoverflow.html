@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>FILL THE FORM</h1>
+    <input type="number" name="number" id="id1" max="100">
+    <button onclick="fun()">ok</button>
+    <p> if the number greater than 100</p>
+    <p id="demo"></p>
+    <script>
+        function fun()
+        {
+            let  text;
+            if(document.getElementById("id1").validity.rangeOverflow)
+        {
+            text="value tOO large";
+        }
+        else{
+            text="input ok";
+        }
+    
+        document.getElementById("demo").innerText=text;
+    }
+    </script>
+
+    
+</body>
+</html>

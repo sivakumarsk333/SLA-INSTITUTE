@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>array using jons</title>
+</head>
+<body>
+   <h2>map & filter</h2>
+   <p id="output"></p>
+    <script>
+        const numbers=[1,2,3,4,5,6];
+        const squares =numbers.map(n=>n*n);
+        document.write("<p><b>square:</b>"+squares+"</p>")
+        
+   
+//fillter
+
+ const filtered=numbers.filter(n=>n>2);
+ document.write("<p><b>original:</b>"+numbers+"</p>")
+
+ document.write("<p><b>filtered >2:</b>"+filtered+"</p>")
+
+
+ const students=[{name:"arun",age:15},
+               {name:"sellu",age:21},
+                {name:"arun",age:34}
+
+                             ];
+                           const resuls=students.filter(num=>num.age>=17)
+                           
+                           const output=resuls.map(n=> `name:${n.name}`)
+                           document.getElementById("output").innerHTML=output
+                           
+
+  </script>
+</body>
+</html>

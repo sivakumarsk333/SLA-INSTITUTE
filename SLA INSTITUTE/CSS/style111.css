@@ -1,0 +1,72 @@
+body{
+    background-color: rgb(246, 245, 244);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 60px;
+    margin: 0%;
+    
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-areas: 
+    "one two two"
+    "one three four"
+    "one five five"
+    "one seven seven"
+    "eigth nine nine";
+    gap: 3px;
+    text-align: center;
+    color: white
+
+}
+.grid-item-1{
+    grid-area: one;
+    background-color: skyblue;
+    
+    padding: 20px;
+    
+}
+.grid-item-2{
+     grid-area: two;
+    background-color: orangered;
+    
+    padding: 20px;
+}
+.grid-item-3{
+    background-color: dodgerblue;
+    padding: 20px;
+   
+}
+.grid-item-4{
+    background-color: rgb(187, 136, 16);
+    padding: 20px;
+   
+     
+}
+.grid-item-5{
+   
+     grid-area: five;
+    background-color: rgb(88, 56, 127);
+    padding: 20px;
+ 
+    
+}
+.grid-item-6{
+    background-color: rgb(16, 187, 53);
+    padding: 20px;
+}
+.grid-item-7{
+    background-color: rgb(255, 154, 3);
+    padding: 20px;
+}
+.grid-item-8{
+    background-color: rgb(16, 176, 187);
+    padding: 20px;
+  
+}
+.grid-item-9{
+    grid-area: nine;
+    background-color: rgb(93, 0, 0);
+    padding: 20px;
+}
+

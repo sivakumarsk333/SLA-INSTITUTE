@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">Hello dom</h1>
+    <p>this is a paragraog</p>
+    <button onclick="changetitle()">click me</button>
+    <script>
+        function changetitle()
+        {
+            // accesing the dom and changing content
+            // document-represents the whole HTML document
+
+            document.getElementById("title").textContent="Title changed !!"
+        //    change  backgroundColor using DOM
+            document.body.style.backgroundColor="lightblue";
+        }
+    </script>
+</body>
+</html>

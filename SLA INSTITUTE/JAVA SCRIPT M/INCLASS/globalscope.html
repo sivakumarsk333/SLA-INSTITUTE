@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Scope Example</title>
+</head>
+<body>
+
+<h2>JavaScript Scope Example</h2>
+
+<script>
+    // Global Scope
+    let Var = "I am Global Scope";
+    document.write(Var);
+
+    function showScope() {
+        // Function Scope
+        let functionVar = " I am Function Scope";
+        document.write(functionVar + "<br>");
+    }
+     showScope()
+        if (true) {
+            // Block Scope
+            let blockVar = "📦 I am Block Scope";
+            document.write(blockVar + "<br>");
+
+            console.log("Inside Block:");
+            console.log(globalVar);     // ✅
+            console.log(functionVar);  // ✅
+            console.log(blockVar);     // ✅
+        }
+        {
+
+        console.log("Inside Function:");
+        console.log(globalVar);        // ✅
+        console.log(functionVar);      // ✅
+        // console.log(blockVar);     ❌ Error
+    }
+
+    showScope();
+
+    console.log("Outside Function:");
+    console.log(globalVar);            // ✅
+    // console.log(functionVar);      ❌ Error
+    // console.log(blockVar);         ❌ Error
+</script>
+
+</body>
+</html>
